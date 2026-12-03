@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" role="img" aria-labelledby="title desc">
+  <title id="title">Set mainan anjing Fetch Frenzy</title>
+  <desc id="desc">Bola tenis kuning hijau, tali biru, dan frisbee untuk anjing.</desc>
+  <defs>
+    <linearGradient id="ball" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ffef5a"/>
+      <stop offset="1" stop-color="#9be24c"/>
+    </linearGradient>
+    <linearGradient id="frisbee" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ff70cf"/>
+      <stop offset="1" stop-color="#d800a7"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="13" stdDeviation="12" flood-color="#3f0791" flood-opacity=".18"/>
+    </filter>
+  </defs>
+  <ellipse cx="300" cy="458" rx="170" ry="24" fill="#3f0791" opacity=".14"/>
+  <g filter="url(#shadow)">
+    <g transform="translate(242 287) rotate(-8)">
+      <circle r="103" fill="url(#ball)"/>
+      <path d="M-76-65c45 20 82 64 89 128M76 65C32 45-6 2-13-63" fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" opacity=".92"/>
+      <ellipse cx="0" cy="0" rx="18" ry="14" fill="#3f0791" opacity=".9"/>
+      <circle cx="-20" cy="-19" r="7" fill="#3f0791" opacity=".9"/>
+      <circle cx="0" cy="-26" r="7" fill="#3f0791" opacity=".9"/>
+      <circle cx="20" cy="-19" r="7" fill="#3f0791" opacity=".9"/>
+    </g>
+    <path d="M330 341c71 3 116 43 139 97" fill="none" stroke="#3f0791" stroke-width="33" stroke-linecap="round"/>
+    <path d="M334 341c66 4 108 40 129 89" fill="none" stroke="#bfedfe" stroke-width="21" stroke-linecap="round"/>
+    <path d="M344 343c62 8 98 40 118 82" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" stroke-dasharray="3 12"/>
+    <path d="M458 433c14 21 37 27 58 15 16-10 22-27 20-42" fill="none" stroke="#3f0791" stroke-width="33" stroke-linecap="round"/>
+    <path d="M463 435c13 12 28 14 42 7 9-5 14-14 14-24" fill="none" stroke="#bfedfe" stroke-width="21" stroke-linecap="round"/>
+    <g transform="translate(426 202) rotate(13)">
+      <ellipse cx="0" cy="0" rx="112" ry="44" fill="url(#frisbee)"/>
+      <ellipse cx="0" cy="-8" rx="83" ry="27" fill="#ffb4e7"/>
+      <ellipse cx="0" cy="-8" rx="47" ry="14" fill="#ffffff" opacity=".55"/>
+      <text x="0" y="4" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="18" font-weight="900" letter-spacing="2" fill="#3f0791">FETCH!</text>
+    </g>
+  </g>
+  <path d="M145 104l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="#ff70cf"/>
+  <path d="M483 326l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="#ffe36e"/>
+  <circle cx="135" cy="337" r="8" fill="#bfedfe"/>
+  <circle cx="476" cy="102" r="6" fill="#ffffff"/>
+</svg>

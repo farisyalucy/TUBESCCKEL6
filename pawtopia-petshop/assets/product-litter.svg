@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" role="img" aria-labelledby="title desc">
+  <title id="title">Kemasan Clean Paws Litter</title>
+  <desc id="desc">Kantong pasir kucing berwarna mint dengan label putih dan sekop ungu.</desc>
+  <defs>
+    <linearGradient id="bag" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#a7f7d1"/>
+      <stop offset="1" stop-color="#4ed8b2"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-20%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="15" stdDeviation="14" flood-color="#3f0791" flood-opacity=".2"/>
+    </filter>
+  </defs>
+  <ellipse cx="300" cy="464" rx="160" ry="22" fill="#3f0791" opacity=".15"/>
+  <g filter="url(#shadow)">
+    <path d="M192 109h222v326q0 25-25 25H217q-25 0-25-25z" fill="#27b899"/>
+    <path d="M174 104h242v328q0 27-27 27H201q-27 0-27-27z" fill="url(#bag)"/>
+    <rect x="174" y="87" width="242" height="36" rx="18" fill="#3f0791"/>
+    <rect x="199" y="98" width="192" height="7" rx="3.5" fill="#ffffff"/>
+    <circle cx="295" cy="105" r="5" fill="#e30ba6"/>
+    <rect x="198" y="163" width="194" height="203" rx="27" fill="#ffffff"/>
+    <text x="295" y="194" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="2.5" fill="#e30ba6">PAWTOPIA CARE</text>
+    <text x="295" y="234" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="-.6" fill="#3f0791">CLEAN</text>
+    <text x="295" y="266" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="30" font-weight="900" letter-spacing="-.6" fill="#3f0791">PAWS</text>
+    <g transform="translate(295 311)">
+      <path d="M-37 8h74l-10 34h-54z" fill="#5b00ed"/>
+      <path d="M-48 0h96l-5 12h-86z" fill="#3f0791"/>
+      <path d="M-12 0v-30q0-12 12-12t12 12v30" fill="none" stroke="#5b00ed" stroke-width="8" stroke-linecap="round"/>
+      <circle cx="-1" cy="25" r="4" fill="#bfedfe"/>
+      <circle cx="12" cy="25" r="4" fill="#bfedfe"/>
+      <circle cx="-14" cy="25" r="4" fill="#bfedfe"/>
+    </g>
+    <text x="295" y="357" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="9" font-weight="700" letter-spacing="1.6" fill="#3f0791">CAT LITTER · 5 L</text>
+    <rect x="215" y="383" width="160" height="38" rx="19" fill="#3f0791"/>
+    <text x="295" y="407" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="10" font-weight="700" letter-spacing="1.5" fill="#ffffff">ODOR CONTROL</text>
+    <g fill="#d9ffe9">
+      <circle cx="213" cy="444" r="5"/>
+      <circle cx="229" cy="450" r="3.5"/>
+      <circle cx="244" cy="441" r="4"/>
+      <circle cx="373" cy="443" r="4.5"/>
+    </g>
+  </g>
+  <path d="M454 160l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="#3f0791" opacity=".65"/>
+  <path d="M137 306l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="#e30ba6"/>
+  <circle cx="464" cy="351" r="9" fill="#bfedfe"/>
+  <circle cx="135" cy="177" r="6" fill="#ffffff"/>
+</svg>

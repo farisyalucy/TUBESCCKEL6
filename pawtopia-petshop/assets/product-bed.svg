@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" role="img" aria-labelledby="title desc">
+  <title id="title">Kasur Cloud Nine</title>
+  <desc id="desc">Kasur hewan berbentuk donat berwarna ungu dan merah muda dengan kucing oranye yang tidur.</desc>
+  <defs>
+    <linearGradient id="bed" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#ff72c9"/>
+      <stop offset="1" stop-color="#c400a5"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7545ff"/>
+      <stop offset="1" stop-color="#3f0791"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="17" stdDeviation="14" flood-color="#3f0791" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <ellipse cx="300" cy="443" rx="198" ry="30" fill="#3f0791" opacity=".17"/>
+  <g filter="url(#shadow)">
+    <ellipse cx="300" cy="354" rx="196" ry="103" fill="#360083"/>
+    <ellipse cx="300" cy="335" rx="196" ry="103" fill="url(#rim)"/>
+    <ellipse cx="300" cy="330" rx="154" ry="76" fill="#dad9ff"/>
+    <ellipse cx="300" cy="332" rx="137" ry="61" fill="#ffffff"/>
+    <ellipse cx="300" cy="340" rx="105" ry="39" fill="#efeaff"/>
+    <g transform="translate(286 325)">
+      <path d="M-77 29c7-37 45-55 78-40 15-26 51-27 66-2 26-6 48 14 47 39z" fill="#ffb45f"/>
+      <circle cx="-47" cy="-9" r="31" fill="#ffc475"/>
+      <path d="M-70-25l-4-29 29 14zM-26-35l11-27 17 29z" fill="#ffc475"/>
+      <path d="M-56-9q8 7 17 0" fill="none" stroke="#3f0791" stroke-width="4" stroke-linecap="round"/>
+      <path d="M-58 4q9 6 18 0" fill="none" stroke="#3f0791" stroke-width="3" stroke-linecap="round"/>
+      <path d="M-32-8h-15M-24-1h-14" stroke="#3f0791" stroke-width="2.5" stroke-linecap="round" opacity=".6"/>
+      <path d="M75 27c33 1 46-26 30-44" fill="none" stroke="#ffb45f" stroke-width="17" stroke-linecap="round"/>
+      <path d="M-10 23c13 7 27 7 40 0" fill="none" stroke="#e78d32" stroke-width="4" stroke-linecap="round" opacity=".65"/>
+    </g>
+    <ellipse cx="300" cy="372" rx="152" ry="60" fill="none" stroke="#cac4f4" stroke-width="3" stroke-dasharray="4 12" opacity=".8"/>
+    <g transform="translate(417 260)">
+      <path d="M0-28l8 20 20 8-20 8-8 20-8-20-20-8 20-8z" fill="#ffe36e"/>
+    </g>
+    <g transform="translate(169 273) scale(.65)">
+      <path d="M0-28l8 20 20 8-20 8-8 20-8-20-20-8 20-8z" fill="#bfedfe"/>
+    </g>
+  </g>
+  <circle cx="141" cy="401" r="10" fill="#ffffff"/>
+  <circle cx="463" cy="405" r="7" fill="#bfedfe"/>
+  <path d="M469 151l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="#ffe36e"/>
+</svg>

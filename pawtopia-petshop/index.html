@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#5b00ed">
+  <meta name="description" content="Pawtopia menyediakan makanan, mainan, dan perawatan pilihan untuk kucing dan anjing. Dikurasi dokter hewan, dikirim dengan cinta.">
+  <title>Pawtopia — Pet goods for happy tails</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <svg class="icon-sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="i-paw" viewBox="0 0 24 24">
+        <ellipse cx="12" cy="16.1" rx="5.4" ry="4.5" fill="currentColor"/>
+        <circle cx="5.8" cy="10.4" r="2.5" fill="currentColor"/>
+        <circle cx="10" cy="6.8" r="2.7" fill="currentColor"/>
+        <circle cx="14.8" cy="7.1" r="2.6" fill="currentColor"/>
+        <circle cx="18.4" cy="11" r="2.2" fill="currentColor"/>
+      </symbol>
+      <symbol id="i-search" viewBox="0 0 24 24">
+        <circle cx="10.7" cy="10.7" r="6.7" fill="none" stroke="currentColor" stroke-width="2.2"/>
+        <path d="m15.6 15.6 4.3 4.3" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-bag" viewBox="0 0 24 24">
+        <path d="M5 8.5h14l-1.1 11a2 2 0 0 1-2 1.8H8.1a2 2 0 0 1-2-1.8z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M8.7 9V7a3.3 3.3 0 0 1 6.6 0v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        <path d="M9.3 13.5h5.4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-arrow" viewBox="0 0 24 24">
+        <path d="M4 12h15M13 5.8l6.2 6.2-6.2 6.2" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24">
+        <path d="M12 4.5v15M4.5 12h15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-minus" viewBox="0 0 24 24">
+        <path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-close" viewBox="0 0 24 24">
+        <path d="m5.5 5.5 13 13m0-13-13 13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24">
+        <path d="M12 20.1S4 15.3 4 9.6A4.4 4.4 0 0 1 12 7a4.4 4.4 0 0 1 8 2.6c0 5.7-8 10.5-8 10.5Z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-check" viewBox="0 0 24 24">
+        <path d="m5 12.4 4.3 4.3L19.2 6.8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-truck" viewBox="0 0 24 24">
+        <path d="M3 6.5h11v10H3zM14 9.5h3.4l3.1 3.2v3.8H14z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+        <circle cx="7.2" cy="17.5" r="2.1" fill="none" stroke="currentColor" stroke-width="1.9"/>
+        <circle cx="17.2" cy="17.5" r="2.1" fill="none" stroke="currentColor" stroke-width="1.9"/>
+      </symbol>
+      <symbol id="i-shield" viewBox="0 0 24 24">
+        <path d="M12 3.2 19 6v5.3c0 4.5-2.8 7.7-7 9.5-4.2-1.8-7-5-7-9.5V6z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+        <path d="m8.7 11.8 2.2 2.2 4.4-4.4" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-return" viewBox="0 0 24 24">
+        <path d="M4.2 9.2a8 8 0 1 1-.1 6.3" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"/>
+        <path d="M3 4.5v5h5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+      </symbol>
+      <symbol id="i-chat" viewBox="0 0 24 24">
+        <path d="M20.2 11.1a7.5 7.5 0 0 1-7.7 7.3 8.8 8.8 0 0 1-3.1-.6L4.4 20l1.9-4.4a7 7 0 0 1-1.4-4.4A7.5 7.5 0 0 1 12.6 4a7.5 7.5 0 0 1 7.6 7.1Z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+        <circle cx="8.7" cy="11.4" r="1" fill="currentColor"/>
+        <circle cx="12.6" cy="11.4" r="1" fill="currentColor"/>
+        <circle cx="16.5" cy="11.4" r="1" fill="currentColor"/>
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24">
+        <path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-bowl" viewBox="0 0 24 24">
+        <path d="M3.5 10.5h17L18.3 19H5.7z" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"/>
+        <path d="M7.8 13.2h8.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M9.2 7.3c-.8-1.2-.2-2.4.7-3.3M13.2 7.3c-.8-1.2-.2-2.4.7-3.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-toy" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.9"/>
+        <path d="M4 9.5c5.3-.6 10.3 2.3 14.7 8.2M8.2 4.1c-.7 6.6 2.7 12.7 8.8 16.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-brush" viewBox="0 0 24 24">
+        <path d="M6.2 5.2 15 14l-3.1 3.1L3 8.3V3h5.3z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+        <path d="m13.8 15.2 3.5 3.5M18.1 6.6l1.7 1.7M15.6 3.9l4.4 4.4M19.8 12.3l1.2 1.2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </symbol>
+      <symbol id="i-sparkle" viewBox="0 0 24 24">
+        <path d="M12 2.5 14.3 9l6.7 3-6.7 3-2.3 6.5L9.7 15 3 12l6.7-3z" fill="currentColor"/>
+      </symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24">
+        <path d="M4.5 7h15M9 4h6l1 3H8zM6.5 7l.8 13h9.4l.8-13" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="promo-bar" aria-label="Gratis ongkir minimal belanja seratus lima puluh ribu rupiah. Bonus treats untuk box pertama. Dikurasi dokter hewan.">
+    <div class="promo-track" aria-hidden="true">
+      <div class="promo-group">
+        <span>GRATIS ONGKIR MIN. RP150.000</span><span class="promo-star">✦</span>
+        <span>BONUS TREATS UNTUK BOX PERTAMA</span><span class="promo-star">✦</span>
+        <span>DIKURASI DOKTER HEWAN</span><span class="promo-star">✦</span>
+        <span>DIPAKET DENGAN CINTA</span><span class="promo-star">✦</span>
+      </div>
+      <div class="promo-group">
+        <span>GRATIS ONGKIR MIN. RP150.000</span><span class="promo-star">✦</span>
+        <span>BONUS TREATS UNTUK BOX PERTAMA</span><span class="promo-star">✦</span>
+        <span>DIKURASI DOKTER HEWAN</span><span class="promo-star">✦</span>
+        <span>DIPAKET DENGAN CINTA</span><span class="promo-star">✦</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header" id="top">
+    <div class="hero-orb hero-orb--one" aria-hidden="true"></div>
+    <div class="hero-orb hero-orb--two" aria-hidden="true"></div>
+    <div class="hero-paw-pattern" aria-hidden="true">
+      <svg><use href="#i-paw"></use></svg>
+      <svg><use href="#i-paw"></use></svg>
+      <svg><use href="#i-paw"></use></svg>
+    </div>
+
+    <nav class="navbar container" aria-label="Navigasi utama">
+      <a class="brand" href="#top" aria-label="Pawtopia, kembali ke atas">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-paw"></use></svg></span>
+        <span class="brand-word">pawtopia<span>.</span></span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Buka menu navigasi">
+        <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+      </button>
+
+      <div class="nav-links" id="primary-nav">
+        <a href="#shop">Belanja</a>
+        <a href="#shop" data-filter-jump="kucing">Kucing</a>
+        <a href="#shop" data-filter-jump="anjing">Anjing</a>
+        <a href="#subscription">Box Bulanan</a>
+        <a href="#reviews">Ulasan</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="icon-button" type="button" data-search-open aria-label="Cari produk">
+          <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+        </button>
+        <a class="nav-pill" href="#subscription">Mulai box</a>
+        <button class="cart-button" type="button" data-cart-toggle aria-label="Buka keranjang belanja">
+          <svg class="icon" aria-hidden="true"><use href="#i-bag"></use></svg>
+          <span class="cart-count" data-cart-count>0</span>
+        </button>
+      </div>
+    </nav>
+
+    <div class="hero container">
+      <div class="hero-art" aria-label="Kucing-kucing pelanggan Pawtopia">
+        <span class="hero-dots" aria-hidden="true"></span>
+        <div class="hero-rating-pill">
+          <span class="stars" aria-hidden="true">★★★★★</span>
+          <span><strong>4.9</strong> · 12,4k reviews</span>
+        </div>
+
+        <figure class="cat-frame cat-frame--main">
+          <img src="assets/cat-coco.jpg" alt="Anak kucing golden yang lucu sedang mengangkat satu paw" fetchpriority="high">
+          <figcaption><span class="status-dot"></span> Mochi · 4 bulan</figcaption>
+        </figure>
+
+        <figure class="cat-frame cat-frame--pepper">
+          <img src="assets/cat-pepper.jpg" alt="Kucing oranye mengangkat paw dengan ekspresi lucu">
+          <figcaption>Pepper</figcaption>
+        </figure>
+
+        <figure class="cat-frame cat-frame--biscuit">
+          <img src="assets/cat-biscuit.jpg" alt="Kucing abu-abu menggemaskan memakai kacamata hitam">
+          <figcaption>Biskuit</figcaption>
+        </figure>
+
+        <img class="hero-pack" src="assets/product-salmon.svg" alt="Kemasan makanan kucing Salmon Crunch">
+
+        <div class="hero-approval" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><use href="#i-paw"></use></svg>
+          <span>PAW<br>APPROVED</span>
+        </div>
+
+        <span class="spark spark--one" aria-hidden="true">✦</span>
+        <span class="spark spark--two" aria-hidden="true">✦</span>
+        <span class="spark spark--three" aria-hidden="true">✦</span>
+        <span class="hero-ring" aria-hidden="true"></span>
+      </div>
+
+      <div class="hero-copy">
+        <p class="review-proof"><span class="stars" aria-hidden="true">★★★★★</span> 12.400+ ekor bahagia</p>
+        <h1>MAKANAN BAGUS.<br>EKOR LEBIH<br><span>GEMBIRA.</span></h1>
+        <p class="hero-lede">Makanan utuh, treats jujur, dan mainan yang bikin hari mereka lebih seru. Dipilih dokter hewan, dikirim ke pintu rumahmu.</p>
+
+        <div class="bundle-builder">
+          <div class="bundle-head">
+            <span>Bikin paket bulanan</span>
+            <span class="bundle-note">Hemat 20%</span>
+          </div>
+          <div class="bundle-options" role="group" aria-label="Pilih paket untuk hewan peliharaanmu">
+            <button class="bundle-choice is-selected" type="button" data-pet="Kucing" aria-pressed="true">
+              <svg class="icon" aria-hidden="true"><use href="#i-paw"></use></svg>
+              Kucing
+            </button>
+            <button class="bundle-choice" type="button" data-pet="Anjing" aria-pressed="false">
+              <svg class="icon" aria-hidden="true"><use href="#i-paw"></use></svg>
+              Anjing
+            </button>
+          </div>
+          <p class="bundle-footnote">Bisa ganti isi &amp; dijeda kapan saja.</p>
+        </div>
+
+        <div class="hero-actions">
+          <button class="button button--primary button--hero" type="button" data-add-bundle>
+            Mulai langganan
+            <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </button>
+          <a class="button button--outline" href="#shop">Lihat menu</a>
+        </div>
+
+        <div class="seal-row" aria-label="Keunggulan produk">
+          <div class="seal"><span>100%<br><b>NATURAL</b></span></div>
+          <div class="seal seal--alt"><span>VET<br><b>APPROVED</b></span></div>
+          <div class="seal"><span>NO<br><b>JUNK</b></span></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="category-rail" aria-labelledby="category-title">
+      <div class="container category-inner">
+        <div class="category-intro">
+          <p class="eyebrow">SHOP BY PET</p>
+          <h2 id="category-title">Pilih temanmu.</h2>
+        </div>
+        <div class="category-scroll" role="group" aria-label="Filter kategori produk">
+          <button class="category-tab is-active" type="button" data-filter="all" aria-pressed="true">
+            <span class="category-thumb category-thumb--all"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-paw"></use></svg></span>
+            <span>Semua</span>
+          </button>
+          <button class="category-tab" type="button" data-filter="kucing" aria-pressed="false">
+            <span class="category-thumb"><img src="assets/cat-sunny.jpg" alt=""></span>
+            <span>Kucing</span>
+          </button>
+          <button class="category-tab" type="button" data-filter="anjing" aria-pressed="false">
+            <span class="category-thumb"><img src="assets/dog-golden.jpg" alt=""></span>
+            <span>Anjing</span>
+          </button>
+          <button class="category-tab" type="button" data-filter="makanan" aria-pressed="false">
+            <span class="category-thumb category-thumb--icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-bowl"></use></svg></span>
+            <span>Makanan</span>
+          </button>
+          <button class="category-tab" type="button" data-filter="mainan" aria-pressed="false">
+            <span class="category-thumb category-thumb--icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-toy"></use></svg></span>
+            <span>Mainan</span>
+          </button>
+          <button class="category-tab" type="button" data-filter="grooming" aria-pressed="false">
+            <span class="category-thumb category-thumb--icon"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-brush"></use></svg></span>
+            <span>Grooming</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="value-strip" aria-label="Keuntungan belanja di Pawtopia">
+      <div class="container value-list">
+        <div class="value-item">
+          <span class="value-icon"><svg class="icon" aria-hidden="true"><use href="#i-truck"></use></svg></span>
+          <div><strong>Gratis ongkir</strong><span>Min. belanja Rp150.000</span></div>
+        </div>
+        <div class="value-item">
+          <span class="value-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span>
+          <div><strong>Dikurasi dokter hewan</strong><span>Untuk kucing &amp; anjing</span></div>
+        </div>
+        <div class="value-item">
+          <span class="value-icon"><svg class="icon" aria-hidden="true"><use href="#i-return"></use></svg></span>
+          <div><strong>Retur 30 hari</strong><span>Belanja tanpa ragu</span></div>
+        </div>
+        <div class="value-item">
+          <span class="value-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg></span>
+          <div><strong>Bantuan paw-some</strong><span>Setiap hari, 08.00–21.00</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="subscription" id="subscription">
+      <div class="subscription-shape subscription-shape--one" aria-hidden="true"></div>
+      <div class="subscription-shape subscription-shape--two" aria-hidden="true"></div>
+      <div class="container">
+        <div class="subscription-panel">
+          <div class="subscription-copy">
+            <p class="eyebrow">PAWTOPIA BOX</p>
+            <h2>KEJUTAN SERU.<br>TIAP BULAN.</h2>
+            <p class="subscription-lede">Dari makanan baru, treats, sampai mainan—semua dipilih sesuai ukuran, usia, dan selera si kecil.</p>
+            <ul class="check-list">
+              <li><span><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span> 6+ produk pilihan setiap bulan</li>
+              <li><span><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span> Diskon hingga 20% vs beli satuan</li>
+              <li><span><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span> Dipersonalisasi untuk profil pet-mu</li>
+              <li><span><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span> Gratis ongkir ke seluruh Indonesia</li>
+            </ul>
+            <div class="subscription-buy">
+              <div class="subscription-price">
+                <span>Mulai dari</span>
+                <strong>Rp129.000</strong>
+                <span>/bulan</span>
+              </div>
+              <button class="button button--primary" type="button" data-add-bundle>
+                Buat box pertamaku
+                <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+              </button>
+            </div>
+          </div>
+
+          <div class="subscription-art">
+            <div class="subscription-photo">
+              <img src="assets/cat-sunny.jpg" alt="Kucing lucu berbandana kuning tersenyum bahagia">
+              <span class="photo-label">BOX #014 · UNTUK MOCHI</span>
+            </div>
+            <img class="subscription-box" src="assets/pawtopia-box.svg" alt="Ilustrasi box langganan Pawtopia berisi makanan dan mainan">
+            <span class="round-sticker">6+ PRODUK<br>SETIAP BOX</span>
+            <span class="mini-tag">PALING LARIS</span>
+            <svg class="subscription-paw" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-paw"></use></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shop" id="shop" aria-labelledby="shop-title">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">THE ESSENTIALS</p>
+            <h2 id="shop-title">SEMUA YANG<br>MEREKA SUKA.</h2>
+          </div>
+          <div class="section-heading-side">
+            <p>Makanan, mainan, dan perawatan—dipilih yang benar-benar dipakai setiap hari.</p>
+            <div class="shop-toolbar">
+              <p><strong data-product-count>8</strong> produk <span data-active-filter>· semua</span></p>
+              <button class="reset-filter" type="button" data-filter-reset hidden>Reset filter <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="product-grid" data-product-grid>
+          <article class="product-card" data-id="salmon" data-category="kucing makanan" data-name="Salmon Crunch">
+            <div class="product-media product-media--salmon">
+              <span class="product-badge product-badge--grape">Best seller</span>
+              <button class="wishlist" type="button" aria-label="Simpan Salmon Crunch ke favorit" aria-pressed="false">
+                <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>
+              </button>
+              <img src="assets/product-salmon.svg" alt="Kemasan makanan kucing Salmon Crunch">
+            </div>
+            <div class="product-info">
+              <p class="product-kicker">Makanan kucing · 1.5 kg</p>
+              <h3>Salmon Crunch</h3>
+              <p class="product-rating"><span class="stars" aria-hidden="true">★★★★★</span> <span>4.9 (312)</span></p>
+              <div class="product-bottom">
+                <p class="price">Rp149.000</p>
+                <button class="add-button" type="button" data-add="salmon">Tambah <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="tuna" data-category="kucing makanan" data-name="Tuna Dream">
+            <div class="product-media product-media--tuna">
+              <span class="product-badge product-badge--pink">Baru</span>
+              <button class="wishlist" type="button" aria-label="Simpan Tuna Dream ke favorit" aria-pressed="false">
+                <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>
+              </button>
+              <img src="assets/product-tuna.svg" alt="Pouch makanan basah kucing Tuna Dream">
+            </div>
+            <div class="product-info">
+              <p class="product-kicker">Makanan basah kucing · 6 × 85 g</p>
+              <h3>Tuna Dream</h3>
+              <p class="product-rating"><span class="stars" aria-hidden="true">★★★★★</span> <span>4.8 (198)</span></p>
+              <div class="product-bottom">
+                <p class="price">Rp35.000</p>
+                <button class="add-button" type="button" data-add="tuna">Tambah <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="chicken" data-category="anjing makanan" data-name="Chicken Feast">
+            <div class="product-media product-media--chicken">
+              <span class="product-badge product-badge--aqua">High protein</span>
+              <button class="wishlist" type="button" aria-label="Simpan Chicken Feast ke favorit" aria-pressed="false">
+                <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>
+              </button>
+              <img src="assets/product-chicken.svg" alt="Kemasan makanan anjing Chicken Feast">
+            </div>
+            <div class="product-info">
+              <p class="product-kicker">Makanan anjing · 3 kg</p>
+              <h3>Chicken Feast</h3>
+              <p class="product-rating"><span class="stars" aria-hidden="true">★★★★★</span> <span>4.9 (241)</span></p>
+              <div class="product-bottom">
+                <p class="price">Rp189.000</p>
+                <button class="add-button" type="button" data-add="chicken">Tambah <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="purrplay" data-category="kucing mainan" data-name="Purr Play Kit">
+            <div class="product-media product-media--purr">
+              <span class="product-badge product-badge--grape">Favorit</span>
+              <button class="wishlist" type="button" aria-label="Simpan Purr Play Kit ke favorit" aria-pressed="false">
+                <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>
+              </button>
+              <img src="assets/product-toy-cat.svg" alt="Set mainan kucing Purr Play dengan bola benang dan tongkat bulu">
+            </div>
+            <div class="product-info">
+              <p class="product-kicker">Mainan kucing · 4 pcs</p>
+              <h3>Purr Play Kit</h3>
+              <p class="product-rating"><span class="stars" aria-hidden="true">★★★★★</span> <span>4.8 (174)</span></p>
+              <div class="product-bottom">
+                <p class="price">Rp89.000</p>
+                <button class="add-button" type="button" data-add="purrplay">Tambah <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="fetch" data-category="anjing mainan" data-name="Fetch Frenzy">
+            <div class="product-media product-media--fetch">
+              <span class="product-badge product-badge--pink">Baru</span>
+              <button class="wishlist" type="button" aria-label="Simpan Fetch Frenzy ke favorit" aria-pressed="false">
+                <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>
+              </button>
+              <img src="assets/product-toy-dog.svg" alt="Set mainan anjing Fetch Frenzy dengan bola dan tali">
+            </div>
+            <div class="product-info">
+              <p class="product-kicker">Mainan anjing · 3 pcs</p>
+              <h3>Fetch Frenzy</h3>
+              <p class="product-rating"><span class="stars" aria-hidden="true">★★★★★</span> <span>4.7 (87)</span></p>
+              <div class="product-bottom">
+                <p class="price">Rp69.000</p>
+                <button class="add-button" type="button" data-add="fetch">Tambah <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="softpaw" data-category="kucing anjing grooming" data-name="Soft Paw Wash">
+            <div class="product-media product-media--softpaw">
+              <span class="product-badge product-badge--aqua">Vet pick</span>
+              <button class="wishlist" type="button" aria-label="Simpan Soft Paw Wash ke favorit" aria-pressed="false">
+                <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>
+              </button>
+              <img src="assets/product-shampoo.svg" alt="Botol sampo hewan Soft Paw Wash">
+            </div>
+            <div class="product-info">
+              <p class="product-kicker">Sampo kucing &amp; anjing · 400 ml</p>
+              <h3>Soft Paw Wash</h3>
+              <p class="product-rating"><span class="stars" aria-hidden="true">★★★★★</span> <span>4.9 (156)</span></p>
+              <div class="product-bottom">
+                <p class="price">Rp79.000</p>
+                <button class="add-button" type="button" data-add="softpaw">Tambah <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="cloudbed" data-category="kucing anjing" data-name="Cloud Nine Bed">
+            <div class="product-media product-media--bed">
+              <span class="product-badge product-badge--pink">Baru</span>
+              <button class="wishlist" type="button" aria-label="Simpan Cloud Nine Bed ke favorit" aria-pressed="false">
+                <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>
+              </button>
+              <img src="assets/product-bed.svg" alt="Kasur hewan Cloud Nine dengan kucing oranye yang tidur">
+            </div>
+            <div class="product-info">
+              <p class="product-kicker">Kasur pet · ukuran M/L</p>
+              <h3>Cloud Nine Bed</h3>
+              <p class="product-rating"><span class="stars" aria-hidden="true">★★★★★</span> <span>4.8 (64)</span></p>
+              <div class="product-bottom">
+                <p class="price">Rp249.000</p>
+                <button class="add-button" type="button" data-add="cloudbed">Tambah <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card" data-id="cleanpaws" data-category="kucing grooming" data-name="Clean Paws Litter">
+            <div class="product-media product-media--litter">
+              <span class="product-badge product-badge--grape">Hemat</span>
+              <button class="wishlist" type="button" aria-label="Simpan Clean Paws Litter ke favorit" aria-pressed="false">
+                <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>
+              </button>
+              <img src="assets/product-litter.svg" alt="Kemasan pasir kucing Clean Paws Litter">
+            </div>
+            <div class="product-info">
+              <p class="product-kicker">Pasir kucing · 5 L</p>
+              <h3>Clean Paws Litter</h3>
+              <p class="product-rating"><span class="stars" aria-hidden="true">★★★★★</span> <span>4.8 (132)</span></p>
+              <div class="product-bottom">
+                <p class="price">Rp119.000</p>
+                <button class="add-button" type="button" data-add="cleanpaws">Tambah <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="empty-products" data-empty-products hidden>
+          <p>Belum ada produk di kategori ini.</p>
+          <button class="button button--primary" type="button" data-filter-reset>Lihat semua produk</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="why" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <div class="why-heading">
+          <div>
+            <p class="eyebrow">KENAPA PAWTOPIA</p>
+            <h2 id="why-title">DIPILIH MANUSIA.<br>DISETUJUI EKOR.</h2>
+          </div>
+          <p>Kami percaya barang terbaik bukan yang paling ramai—tapi yang paling cocok. Itu sebabnya setiap produk melewati kurasi ketat sebelum masuk ke kotakmu.</p>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card why-card--lilac">
+            <span class="why-number">01</span>
+            <span class="why-icon"><svg class="icon" aria-hidden="true"><use href="#i-paw"></use></svg></span>
+            <h3>BAHAN YANG JELAS</h3>
+            <p>Protein nyata sebagai bahan utama. Tanpa pengisi aneh, tanpa gula tersembunyi, tanpa tebak-tebakan.</p>
+            <span class="why-tag">TRANSPARAN</span>
+          </article>
+          <article class="why-card why-card--sky">
+            <span class="why-number">02</span>
+            <span class="why-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span>
+            <h3>DIKURASI DOKTER HEWAN</h3>
+            <p>Nutrisi, keamanan, dan kenyamanan dicek oleh tim vet kami sebelum produk masuk katalog.</p>
+            <span class="why-tag">VET APPROVED</span>
+          </article>
+          <article class="why-card why-card--grape">
+            <span class="why-number">03</span>
+            <span class="why-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg></span>
+            <h3>BANTUAN PAW-SOME</h3>
+            <p>Bingung pilih makanan atau ukuran? Tim kami siap bantu setiap hari, dari pagi sampai malam.</p>
+            <span class="why-tag">MANUSIA ASLI</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="reviews-top">
+          <div>
+            <p class="eyebrow">REVIEW TERVERIFIKASI</p>
+            <h2 id="reviews-title">12.400+ EKOR<br>BAHAGIA.</h2>
+          </div>
+          <div class="score-card">
+            <div class="score-number">4.9</div>
+            <div>
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <p>Dari 12.438 ulasan<br>pelanggan terverifikasi</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="review-grid">
+          <article class="review-card">
+            <div class="review-stars"><span class="stars" aria-hidden="true">★★★★★</span><span>5.0</span></div>
+            <blockquote>“Salmon Crunch langsung habis dalam hitungan menit. Bulu Mochi juga kelihatan lebih sehat dan berkilau.”</blockquote>
+            <div class="review-author">
+              <img src="assets/cat-mochi.jpg" alt="">
+              <div><strong>Rani</strong><span>Mom of Mochi</span></div>
+              <span class="verified"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Verified</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars"><span class="stars" aria-hidden="true">★★★★★</span><span>5.0</span></div>
+            <blockquote>“Box bulanannya selalu jadi momen paling ditunggu. Isinya beda tiap bulan dan semuanya benar-benar kepakai.”</blockquote>
+            <div class="review-author">
+              <img src="assets/cat-luna.jpg" alt="">
+              <div><strong>Dimas</strong><span>Dad of Luna</span></div>
+              <span class="verified"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Verified</span>
+            </div>
+          </article>
+          <article class="review-card">
+            <div class="review-stars"><span class="stars" aria-hidden="true">★★★★★</span><span>5.0</span></div>
+            <blockquote>“Biskuit punya perut sensitif, jadi aku suka karena ingredients-nya jelas. CS-nya juga cepat banget bantu.”</blockquote>
+            <div class="review-author">
+              <img src="assets/cat-biscuit.jpg" alt="">
+              <div><strong>Sinta</strong><span>Mom of Biskuit</span></div>
+              <span class="verified"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Verified</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="container faq-grid">
+        <div class="faq-intro">
+          <p class="eyebrow">TANYA JAWAB</p>
+          <h2 id="faq-title">ADA YANG<br>BISA KAMI BANTU?</h2>
+          <p>Dari pengiriman sampai pemilihan makanan, temukan jawaban cepat di sini.</p>
+          <a class="contact-card" href="mailto:halo@pawtopia.id">
+            <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg></span>
+            <span><small>MASIH BINGUNG?</small><strong>Chat tim Pawtopia</strong></span>
+            <svg class="icon contact-arrow" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          </a>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>Apakah semua produk aman untuk anak kucing atau anak anjing?</summary>
+            <p>Produk dengan label “kitten”, “puppy”, atau “all life stages” aman untuk usia muda. Jika si kecil punya kondisi khusus, tim kami bisa bantu memilihkan makanan yang sesuai.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Berapa lama pengiriman ke luar Jakarta?</summary>
+            <p>Pesanan diproses dalam 1×24 jam. Pengiriman Jabodetabek biasanya 1–2 hari, Jawa 2–3 hari, dan luar Jawa 3–5 hari kerja. Kamu akan menerima nomor resi lewat email.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Bisa berhenti atau menjeda langganan kapan saja?</summary>
+            <p>Tentu. Kamu bisa menjeda, mengganti jadwal, atau menghentikan langganan kapan saja lewat email konfirmasi. Tidak ada biaya pembatalan.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Bagaimana kebijakan retur produk?</summary>
+            <p>Kamu punya waktu 30 hari untuk retur produk yang belum dibuka. Cukup hubungi tim kami dengan nomor pesanan, dan kami akan mengatur penjemputan atau penggantian.</p>
+          </details>
+          <details class="faq-item">
+            <summary>Apakah ada rekomendasi untuk hewan dengan alergi?</summary>
+            <p>Ada. Kami menyediakan pilihan protein tunggal dan formula hypoallergenic. Ceritakan kebutuhan si kecil lewat chat, dan tim vet kami akan membantu memilih.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="footer">
+    <div class="container footer-cta">
+      <div>
+        <p class="eyebrow">NEWSLETTER</p>
+        <h2>BIAR EKOR SELALU<br><span>BERGOYANG.</span></h2>
+        <p>Tips perawatan, produk baru, dan promo manis—langsung ke inbox-mu.</p>
+      </div>
+      <div class="footer-form-wrap">
+        <form class="newsletter-form" data-newsletter novalidate>
+          <label class="sr-only" for="newsletter-email">Alamat email</label>
+          <input id="newsletter-email" type="email" name="email" placeholder="email@kamu.com" autocomplete="email" required>
+          <button class="button button--footer" type="submit">Kirim <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></button>
+        </form>
+        <p class="form-message" data-form-message aria-live="polite"></p>
+        <p class="privacy-note">Dengan mendaftar, kamu setuju dengan kebijakan privasi kami. Bisa berhenti kapan saja.</p>
+      </div>
+    </div>
+
+    <div class="container footer-main">
+      <div class="footer-brand">
+        <a class="brand brand--footer" href="#top" aria-label="Pawtopia">
+          <span class="brand-mark"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-paw"></use></svg></span>
+          <span class="brand-word">pawtopia<span>.</span></span>
+        </a>
+        <p>Pet goods for happy tails. Dikurasi dengan teliti, dikirim dengan cinta dari Jakarta.</p>
+        <div class="socials" aria-label="Media sosial Pawtopia">
+          <a href="#" aria-label="Instagram Pawtopia">IG</a>
+          <a href="#" aria-label="TikTok Pawtopia">TK</a>
+          <a href="#" aria-label="YouTube Pawtopia">YT</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h3>SHOP</h3>
+        <a href="#shop" data-filter-jump="kucing">Kucing</a>
+        <a href="#shop" data-filter-jump="anjing">Anjing</a>
+        <a href="#shop" data-filter-jump="makanan">Makanan</a>
+        <a href="#shop" data-filter-jump="mainan">Mainan</a>
+      </div>
+      <div class="footer-col">
+        <h3>BANTUAN</h3>
+        <a href="#faq">FAQ</a>
+        <a href="#faq">Pengiriman</a>
+        <a href="#faq">Retur &amp; refund</a>
+        <a href="mailto:halo@pawtopia.id">Hubungi kami</a>
+      </div>
+      <div class="footer-col">
+        <h3>PAWTOPIA</h3>
+        <a href="#why">Tentang kami</a>
+        <a href="#reviews">Ulasan</a>
+        <a href="#subscription">Box bulanan</a>
+        <a href="#footer">Kebijakan privasi</a>
+      </div>
+    </div>
+
+    <div class="container footer-word" aria-hidden="true">PAWTOPIA</div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 Pawtopia. Semua paw dirawat.</p>
+      <div class="payment-chips" aria-label="Metode pembayaran">
+        <span>VISA</span><span>MASTERCARD</span><span>GOPAY</span><span>OVO</span><span>COD</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="site-overlay" data-overlay hidden></div>
+
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true">
+    <div class="cart-head">
+      <div>
+        <p class="eyebrow">KERANJANG</p>
+        <h2 id="cart-title">Belanjaanmu</h2>
+      </div>
+      <button class="circle-button cart-close" type="button" data-cart-close aria-label="Tutup keranjang">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+    </div>
+
+    <div class="shipping-meter">
+      <p data-shipping-text>Belanja Rp150.000 untuk gratis ongkir.</p>
+      <div class="shipping-track" aria-hidden="true"><span class="shipping-fill" data-shipping-fill></span></div>
+    </div>
+
+    <div class="cart-body">
+      <div class="cart-empty" data-cart-empty>
+        <span class="cart-empty-icon"><svg class="icon" aria-hidden="true"><use href="#i-bag"></use></svg></span>
+        <h3>Keranjangmu masih kosong</h3>
+        <p>Isi dengan sesuatu yang bikin ekor bergoyang.</p>
+        <button class="button button--primary" type="button" data-cart-shop>Mulai belanja</button>
+      </div>
+      <div class="cart-items" data-cart-items></div>
+    </div>
+
+    <div class="cart-foot" data-cart-foot>
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <strong data-cart-subtotal>Rp0</strong>
+      </div>
+      <p class="cart-note">Ongkir dihitung saat checkout.</p>
+      <button class="button button--primary button--wide" type="button" data-checkout>
+        Lanjut ke checkout
+        <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+      </button>
+      <p class="cart-secure"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg> Pembayaran aman &amp; terenkripsi</p>
+    </div>
+  </aside>
+
+  <div class="search-modal" id="search-modal" hidden>
+    <div class="search-panel" role="dialog" aria-modal="true" aria-labelledby="search-title">
+      <div class="search-head">
+        <div>
+          <p class="eyebrow">CARI PRODUK</p>
+          <h2 id="search-title">Mau cari apa?</h2>
+        </div>
+        <button class="circle-button" type="button" data-search-close aria-label="Tutup pencarian">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+      <div class="search-field">
+        <svg class="icon" aria-hidden="true"><use href="#i-search"></use></svg>
+        <label class="sr-only" for="site-search">Cari produk</label>
+        <input id="site-search" type="search" placeholder="Coba “salmon”, “mainan”, atau “sampo”..." autocomplete="off">
+        <kbd>ESC</kbd>
+      </div>
+      <div class="search-suggestions">
+        <span>Coba:</span>
+        <button type="button" data-search-term="Salmon">Salmon</button>
+        <button type="button" data-search-term="Mainan">Mainan</button>
+        <button type="button" data-search-term="Anjing">Anjing</button>
+        <button type="button" data-search-term="Grooming">Grooming</button>
+      </div>
+      <div class="search-results" data-search-results>
+        <p class="search-hint">Mulai ketik untuk menemukan produk favorit si kecil.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" data-toast role="status" aria-live="polite">
+    <span class="toast-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span>
+    <span data-toast-message>Ditambahkan ke keranjang.</span>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

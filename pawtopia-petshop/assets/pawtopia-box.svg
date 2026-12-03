@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 520" role="img" aria-labelledby="title desc">
+  <title id="title">Pawtopia Box</title>
+  <desc id="desc">Kotak langganan bulanan berisi makanan, camilan, dan mainan hewan peliharaan.</desc>
+  <defs>
+    <linearGradient id="box" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#8e5cff"/>
+      <stop offset="1" stop-color="#5b00ed"/>
+    </linearGradient>
+    <linearGradient id="boxfront" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#b79bff"/>
+      <stop offset="1" stop-color="#8b5cff"/>
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="16" stdDeviation="14" flood-color="#3f0791" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <ellipse cx="300" cy="455" rx="190" ry="28" fill="#3f0791" opacity=".16"/>
+  <g filter="url(#shadow)">
+    <path d="M124 251l44-58 156 1-32 65z" fill="#dad9ff"/>
+    <path d="M452 251l-42-61-154 1 31 65z" fill="#cac4f4"/>
+    <path d="M137 242h328v174q0 21-21 21H158q-21 0-21-21z" fill="url(#box)"/>
+    <path d="M137 242h328v45H137z" fill="#3f0791"/>
+    <path d="M137 264h328" stroke="#bfedfe" stroke-width="3" stroke-dasharray="8 10" opacity=".65"/>
+    <path d="M420 248l-16 43 28 10 18-45z" fill="#ffffff" opacity=".18"/>
+    <text x="300" y="324" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="43" font-weight="900" letter-spacing="-1" fill="#ffffff">PAWTOPIA</text>
+    <text x="300" y="356" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="700" letter-spacing="7" fill="#bfedfe">MONTHLY BOX</text>
+    <g transform="translate(300 406)">
+      <ellipse cx="0" cy="15" rx="55" ry="22" fill="#e30ba6"/>
+      <circle cx="-17" cy="-3" r="15" fill="#e30ba6"/>
+      <circle cx="18" cy="-3" r="15" fill="#e30ba6"/>
+      <circle cx="0" cy="-15" r="15" fill="#e30ba6"/>
+      <ellipse cx="0" cy="17" rx="24" ry="15" fill="#ffffff"/>
+      <circle cx="-8" cy="13" r="3" fill="#3f0791"/>
+      <circle cx="8" cy="13" r="3" fill="#3f0791"/>
+    </g>
+    <g transform="translate(216 182) rotate(-9)">
+      <rect x="-49" y="-40" width="98" height="158" rx="19" fill="#ff6a66"/>
+      <rect x="-49" y="-54" width="98" height="24" rx="12" fill="#3f0791"/>
+      <rect x="-35" y="-16" width="70" height="80" rx="14" fill="#ffffff"/>
+      <text x="0" y="8" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="12" font-weight="900" fill="#3f0791">SALMON</text>
+      <text x="0" y="24" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="8" font-weight="700" fill="#e30ba6">CRUNCH</text>
+      <path d="M-25 49h50" stroke="#ffd9c8" stroke-width="7" stroke-linecap="round"/>
+      <path d="M-15 64h30" stroke="#ffd9c8" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(377 190) rotate(8)">
+      <rect x="-48" y="-38" width="96" height="153" rx="19" fill="#8b5cff"/>
+      <path d="M-48-38h96v36h-96z" fill="#bfedfe"/>
+      <circle cx="0" cy="29" r="37" fill="#d9fbff"/>
+      <text x="0" y="25" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-size="11" font-weight="900" fill="#3f0791">TUNA</text>
+      <text x="0" y="40" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="7" font-weight="700" fill="#e30ba6">DREAM</text>
+    </g>
+    <g transform="translate(292 192)">
+      <circle r="42" fill="#ffdc45"/>
+      <path d="M-28-24c18 7 40 27 48 52M28 24C10 16-8 1-17-25" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round"/>
+      <circle cx="0" cy="48" r="18" fill="#ff70cf"/>
+    </g>
+    <g fill="#3f0791">
+      <circle cx="167" cy="379" r="6"/>
+      <circle cx="186" cy="390" r="4"/>
+      <circle cx="426" cy="380" r="5"/>
+    </g>
+  </g>
+  <path d="M103 124l6 15 15 6-15 6-6 15-6-15-15-6 15-6z" fill="#ffe36e"/>
+  <path d="M478 115l5 13 13 5-13 5-5 13-5-13-13-5 13-5z" fill="#bfedfe"/>
+  <circle cx="500" cy="287" r="9" fill="#e30ba6"/>
+  <circle cx="96" cy="315" r="7" fill="#ffffff"/>
+</svg>
