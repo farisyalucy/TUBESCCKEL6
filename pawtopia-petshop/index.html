@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#5b00ed">
+  <meta name="pawtopia-api-base" content="/api">
   <meta name="description" content="Pawtopia menyediakan makanan, mainan, dan perawatan pilihan untuk kucing dan anjing. Dikurasi dokter hewan, dikirim dengan cinta.">
   <title>Pawtopia — Pet goods for happy tails</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
@@ -336,164 +337,17 @@
           <div class="section-heading-side">
             <p>Makanan, mainan, dan perawatan—dipilih yang benar-benar dipakai setiap hari.</p>
             <div class="shop-toolbar">
-              <p><strong data-product-count>8</strong> produk <span data-active-filter>· semua</span></p>
+              <p><strong data-product-count>0</strong> produk <span data-active-filter>· semua</span></p>
               <button class="reset-filter" type="button" data-filter-reset hidden>Reset filter <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
             </div>
           </div>
         </div>
 
-        <div class="product-grid" data-product-grid>
-          <article class="product-card" data-id="salmon" data-category="kucing makanan" data-name="Salmon Crunch">
-            <div class="product-media product-media--salmon">
-              <span class="product-badge product-badge--grape">Best seller</span>
-              <button class="wishlist" type="button" aria-label="Simpan Salmon Crunch ke favorit" aria-pressed="false">
-                <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>
-              </button>
-              <img src="assets/product-salmon.svg" alt="Kemasan makanan kucing Salmon Crunch">
-            </div>
-            <div class="product-info">
-              <p class="product-kicker">Makanan kucing · 1.5 kg</p>
-              <h3>Salmon Crunch</h3>
-              <p class="product-rating"><span class="stars" aria-hidden="true">★★★★★</span> <span>4.9 (312)</span></p>
-              <div class="product-bottom">
-                <p class="price">Rp149.000</p>
-                <button class="add-button" type="button" data-add="salmon">Tambah <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></button>
-              </div>
-            </div>
-          </article>
+        <div class="product-grid" data-product-grid aria-busy="true"></div>
 
-          <article class="product-card" data-id="tuna" data-category="kucing makanan" data-name="Tuna Dream">
-            <div class="product-media product-media--tuna">
-              <span class="product-badge product-badge--pink">Baru</span>
-              <button class="wishlist" type="button" aria-label="Simpan Tuna Dream ke favorit" aria-pressed="false">
-                <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>
-              </button>
-              <img src="assets/product-tuna.svg" alt="Pouch makanan basah kucing Tuna Dream">
-            </div>
-            <div class="product-info">
-              <p class="product-kicker">Makanan basah kucing · 6 × 85 g</p>
-              <h3>Tuna Dream</h3>
-              <p class="product-rating"><span class="stars" aria-hidden="true">★★★★★</span> <span>4.8 (198)</span></p>
-              <div class="product-bottom">
-                <p class="price">Rp35.000</p>
-                <button class="add-button" type="button" data-add="tuna">Tambah <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></button>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card" data-id="chicken" data-category="anjing makanan" data-name="Chicken Feast">
-            <div class="product-media product-media--chicken">
-              <span class="product-badge product-badge--aqua">High protein</span>
-              <button class="wishlist" type="button" aria-label="Simpan Chicken Feast ke favorit" aria-pressed="false">
-                <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>
-              </button>
-              <img src="assets/product-chicken.svg" alt="Kemasan makanan anjing Chicken Feast">
-            </div>
-            <div class="product-info">
-              <p class="product-kicker">Makanan anjing · 3 kg</p>
-              <h3>Chicken Feast</h3>
-              <p class="product-rating"><span class="stars" aria-hidden="true">★★★★★</span> <span>4.9 (241)</span></p>
-              <div class="product-bottom">
-                <p class="price">Rp189.000</p>
-                <button class="add-button" type="button" data-add="chicken">Tambah <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></button>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card" data-id="purrplay" data-category="kucing mainan" data-name="Purr Play Kit">
-            <div class="product-media product-media--purr">
-              <span class="product-badge product-badge--grape">Favorit</span>
-              <button class="wishlist" type="button" aria-label="Simpan Purr Play Kit ke favorit" aria-pressed="false">
-                <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>
-              </button>
-              <img src="assets/product-toy-cat.svg" alt="Set mainan kucing Purr Play dengan bola benang dan tongkat bulu">
-            </div>
-            <div class="product-info">
-              <p class="product-kicker">Mainan kucing · 4 pcs</p>
-              <h3>Purr Play Kit</h3>
-              <p class="product-rating"><span class="stars" aria-hidden="true">★★★★★</span> <span>4.8 (174)</span></p>
-              <div class="product-bottom">
-                <p class="price">Rp89.000</p>
-                <button class="add-button" type="button" data-add="purrplay">Tambah <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></button>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card" data-id="fetch" data-category="anjing mainan" data-name="Fetch Frenzy">
-            <div class="product-media product-media--fetch">
-              <span class="product-badge product-badge--pink">Baru</span>
-              <button class="wishlist" type="button" aria-label="Simpan Fetch Frenzy ke favorit" aria-pressed="false">
-                <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>
-              </button>
-              <img src="assets/product-toy-dog.svg" alt="Set mainan anjing Fetch Frenzy dengan bola dan tali">
-            </div>
-            <div class="product-info">
-              <p class="product-kicker">Mainan anjing · 3 pcs</p>
-              <h3>Fetch Frenzy</h3>
-              <p class="product-rating"><span class="stars" aria-hidden="true">★★★★★</span> <span>4.7 (87)</span></p>
-              <div class="product-bottom">
-                <p class="price">Rp69.000</p>
-                <button class="add-button" type="button" data-add="fetch">Tambah <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></button>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card" data-id="softpaw" data-category="kucing anjing grooming" data-name="Soft Paw Wash">
-            <div class="product-media product-media--softpaw">
-              <span class="product-badge product-badge--aqua">Vet pick</span>
-              <button class="wishlist" type="button" aria-label="Simpan Soft Paw Wash ke favorit" aria-pressed="false">
-                <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>
-              </button>
-              <img src="assets/product-shampoo.svg" alt="Botol sampo hewan Soft Paw Wash">
-            </div>
-            <div class="product-info">
-              <p class="product-kicker">Sampo kucing &amp; anjing · 400 ml</p>
-              <h3>Soft Paw Wash</h3>
-              <p class="product-rating"><span class="stars" aria-hidden="true">★★★★★</span> <span>4.9 (156)</span></p>
-              <div class="product-bottom">
-                <p class="price">Rp79.000</p>
-                <button class="add-button" type="button" data-add="softpaw">Tambah <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></button>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card" data-id="cloudbed" data-category="kucing anjing" data-name="Cloud Nine Bed">
-            <div class="product-media product-media--bed">
-              <span class="product-badge product-badge--pink">Baru</span>
-              <button class="wishlist" type="button" aria-label="Simpan Cloud Nine Bed ke favorit" aria-pressed="false">
-                <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>
-              </button>
-              <img src="assets/product-bed.svg" alt="Kasur hewan Cloud Nine dengan kucing oranye yang tidur">
-            </div>
-            <div class="product-info">
-              <p class="product-kicker">Kasur pet · ukuran M/L</p>
-              <h3>Cloud Nine Bed</h3>
-              <p class="product-rating"><span class="stars" aria-hidden="true">★★★★★</span> <span>4.8 (64)</span></p>
-              <div class="product-bottom">
-                <p class="price">Rp249.000</p>
-                <button class="add-button" type="button" data-add="cloudbed">Tambah <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></button>
-              </div>
-            </div>
-          </article>
-
-          <article class="product-card" data-id="cleanpaws" data-category="kucing grooming" data-name="Clean Paws Litter">
-            <div class="product-media product-media--litter">
-              <span class="product-badge product-badge--grape">Hemat</span>
-              <button class="wishlist" type="button" aria-label="Simpan Clean Paws Litter ke favorit" aria-pressed="false">
-                <svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>
-              </button>
-              <img src="assets/product-litter.svg" alt="Kemasan pasir kucing Clean Paws Litter">
-            </div>
-            <div class="product-info">
-              <p class="product-kicker">Pasir kucing · 5 L</p>
-              <h3>Clean Paws Litter</h3>
-              <p class="product-rating"><span class="stars" aria-hidden="true">★★★★★</span> <span>4.8 (132)</span></p>
-              <div class="product-bottom">
-                <p class="price">Rp119.000</p>
-                <button class="add-button" type="button" data-add="cleanpaws">Tambah <svg class="icon" aria-hidden="true"><use href="#i-plus"></use></svg></button>
-              </div>
-            </div>
-          </article>
+        <div class="empty-products" data-products-status role="status">
+          <p data-products-status-text>Memuat produk...</p>
+          <button class="button button--primary" type="button" data-products-retry hidden>Coba lagi</button>
         </div>
 
         <div class="empty-products" data-empty-products hidden>
@@ -683,7 +537,7 @@
     <div class="container footer-word" aria-hidden="true">PAWTOPIA</div>
 
     <div class="container footer-bottom">
-      <p>© 2026 Pawtopia. Semua paw dirawat.</p>
+      <p>© 2026 Pawtopia. Semua paw dirawat.<span data-served-by hidden></span></p>
       <div class="payment-chips" aria-label="Metode pembayaran">
         <span>VISA</span><span>MASTERCARD</span><span>GOPAY</span><span>OVO</span><span>COD</span>
       </div>
@@ -695,7 +549,7 @@
   <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true">
     <div class="cart-head">
       <div>
-        <p class="eyebrow">KERANJANG</p>
+        <p class="eyebrow" data-cart-eyebrow>KERANJANG</p>
         <h2 id="cart-title">Belanjaanmu</h2>
       </div>
       <button class="circle-button cart-close" type="button" data-cart-close aria-label="Tutup keranjang">
@@ -716,6 +570,51 @@
         <button class="button button--primary" type="button" data-cart-shop>Mulai belanja</button>
       </div>
       <div class="cart-items" data-cart-items></div>
+
+      <form class="checkout-form" id="checkout-form" data-checkout-form novalidate hidden>
+        <button class="checkout-back" type="button" data-checkout-back>
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+          Kembali ke keranjang
+        </button>
+        <p class="checkout-intro">Lengkapi data pengiriman untuk menyelesaikan pesananmu.</p>
+
+        <div class="checkout-field">
+          <label for="checkout-name">Nama lengkap</label>
+          <input id="checkout-name" name="name" type="text" autocomplete="name" maxlength="100" required>
+          <p class="checkout-field-error" data-field-error="name"></p>
+        </div>
+        <div class="checkout-field">
+          <label for="checkout-phone">No. HP / WhatsApp</label>
+          <input id="checkout-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="081234567890" maxlength="20" required>
+          <p class="checkout-field-error" data-field-error="phone"></p>
+        </div>
+        <div class="checkout-field">
+          <label for="checkout-email">Email <span>(opsional)</span></label>
+          <input id="checkout-email" name="email" type="email" autocomplete="email" placeholder="email@kamu.com" maxlength="254">
+          <p class="checkout-field-error" data-field-error="email"></p>
+        </div>
+        <div class="checkout-field">
+          <label for="checkout-address">Alamat pengiriman</label>
+          <textarea id="checkout-address" name="address" rows="3" autocomplete="street-address" placeholder="Nama jalan, nomor rumah, kelurahan, kota" maxlength="500" required></textarea>
+          <p class="checkout-field-error" data-field-error="address"></p>
+        </div>
+        <div class="checkout-field">
+          <label for="checkout-notes">Catatan untuk kurir <span>(opsional)</span></label>
+          <textarea id="checkout-notes" name="notes" rows="2" maxlength="300"></textarea>
+          <p class="checkout-field-error" data-field-error="notes"></p>
+        </div>
+
+        <p class="checkout-error" data-checkout-error role="alert" hidden></p>
+      </form>
+
+      <div class="cart-empty checkout-success" data-checkout-success hidden>
+        <span class="cart-empty-icon"><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg></span>
+        <h3 tabindex="-1" data-success-title>Pesanan diterima!</h3>
+        <p>Terima kasih, <span data-success-name></span>. Simpan kode pesanan berikut untuk konfirmasi.</p>
+        <strong class="checkout-code" data-success-code></strong>
+        <p class="checkout-success-total">Total bayar <strong data-success-total>Rp0</strong></p>
+        <button class="button button--primary" type="button" data-success-close>Belanja lagi</button>
+      </div>
     </div>
 
     <div class="cart-foot" data-cart-foot>
@@ -723,9 +622,19 @@
         <span>Subtotal</span>
         <strong data-cart-subtotal>Rp0</strong>
       </div>
-      <p class="cart-note">Ongkir dihitung saat checkout.</p>
+      <p class="cart-note" data-cart-note>Ongkir dihitung saat checkout.</p>
+      <div class="checkout-summary" data-checkout-summary hidden>
+        <div class="checkout-summary-row">
+          <span>Ongkir</span>
+          <span data-checkout-shipping>Rp0</span>
+        </div>
+        <div class="checkout-summary-row checkout-summary-row--total">
+          <span>Total bayar</span>
+          <strong data-checkout-total>Rp0</strong>
+        </div>
+      </div>
       <button class="button button--primary button--wide" type="button" data-checkout>
-        Lanjut ke checkout
+        <span data-checkout-label>Lanjut ke checkout</span>
         <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
       </button>
       <p class="cart-secure"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg> Pembayaran aman &amp; terenkripsi</p>

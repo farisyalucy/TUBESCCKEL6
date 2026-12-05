@@ -4,21 +4,27 @@ Website toko hewan peliharaan dengan tampilan ceria ala Magic Spoon: gradien ung
 
 ## Membuka website
 
-Buka `index.html` langsung di browser (Chrome, Edge, Firefox, atau Safari). Tidak perlu build tool atau server.
-
-Untuk pengalaman terbaik, jalankan server lokal sederhana dari folder ini:
+Katalog produk, checkout, dan newsletter sekarang mengambil data dari backend, jadi website dijalankan lewat server backend (bukan dibuka langsung dari file `index.html`):
 
 ```powershell
-python -m http.server 8000
+cd backend
+npm install
+npm run db:init
+npm start
 ```
 
-Lalu buka `http://localhost:8000`.
+Lalu buka `http://localhost:3000`. Panduan lengkap (konfigurasi database dan deploy ke AWS) ada di [`backend/README.md`](../backend/README.md).
+
+Jika frontend di-hosting terpisah dari backend, ubah alamat API di `<meta name="pawtopia-api-base" content="/api">` pada `index.html`.
 
 ## Fitur
 
 - Hero header dengan kolase kucing, review proof, pemilih paket Kucing/Anjing, dan CTA langganan.
+- Katalog produk dimuat dari backend (`GET /api/products`), lengkap dengan status stok habis.
 - Filter kategori produk (Semua, Kucing, Anjing, Makanan, Mainan, Grooming).
 - Keranjang belanja interaktif: tambah produk, ubah jumlah, hapus item, subtotal, progres gratis ongkir, dan penyimpanan cart via `localStorage`.
+- Checkout di dalam keranjang: form data pengiriman, ringkasan ongkir dan total, lalu pesanan disimpan ke database (`POST /api/orders`).
+- Newsletter tersimpan ke database (`POST /api/newsletter`).
 - Pencarian produk dengan overlay dan hasil instan.
 - Accordion FAQ, validasi newsletter, toast feedback, dan menu mobile.
 - Responsif untuk desktop, tablet, dan mobile.
@@ -41,4 +47,4 @@ pawtopia-petshop/
 
 ## Catatan
 
-Tombol checkout masih berupa demo front-end. Untuk membuatnya live, hubungkan tombol `[data-checkout]` ke payment gateway atau backend toko. Foto kucing berasal dari Unsplash dan ilustrasi produk dibuat sebagai SVG lokal.
+Checkout sudah terhubung ke backend dan pesanan tersimpan di database, tetapi belum memakai payment gateway (status pesanan awal `pending`). Foto kucing berasal dari Unsplash dan ilustrasi produk dibuat sebagai SVG lokal.

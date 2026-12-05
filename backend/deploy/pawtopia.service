@@ -1,0 +1,32 @@
+# =========================================================
+# Service systemd: menjalankan backend otomatis saat EC2 menyala
+# dan menyalakan ulang otomatis jika aplikasi crash.
+#
+# Sesuaikan User dan WorkingDirectory dengan lokasi repo di EC2:
+#   Amazon Linux 2023 -> User=ec2-user, /home/ec2-user/TUBESCCKEL6/backend
+#   Ubuntu            -> User=ubuntu,   /home/ubuntu/TUBESCCKEL6/backend
+#
+# Pasang:
+#   sudo cp deploy/pawtopia.service /etc/systemd/system/pawtopia.service
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now pawtopia
+# Cek log:
+#   sudo journalctl -u pawtopia -f
+# =========================================================
+
+[Unit]
+Description=Pawtopia backend (Node.js)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=ec2-user
+WorkingDirectory=/home/ec2-user/TUBESCCKEL6/backend
+ExecStart=/usr/bin/node src/server.js
+Restart=always
+RestartSec=3
+Environment=NODE_ENV=production
+
+[Install]
+WantedBy=multi-user.target
